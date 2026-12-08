@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aureyt Mail privacy policy</title>
+  <meta name="description" content="How Aureyt Mail accesses, uses, stores and shares your data, including Google user data.">
+  <style>
+    :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #5b5b60; --bg: #ffffff; --line: #e3e3e6; --link: #1f5fbf; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #ececef; --muted: #a3a3aa; --bg: #141416; --line: #2c2c31; --link: #7fb0ff; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+    h1 { font-size: 2rem; margin: 0 0 4px; } h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+    .lead { color: var(--muted); margin-top: 0; } a { color: var(--link); }
+    code { font-size: 0.92em; overflow-wrap: anywhere; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Aureyt Mail privacy policy</h1>
+  <p class="lead">Last updated: 8 December 2026</p>
+
+  <p>Aureyt Mail ("the app") is a private team inbox operated by Aureyt ("the operator", "we"). It runs on the
+    operator's own computer and is used only by the operator and people the operator invites. This policy explains what
+    data the app accesses, how it is used, where it is stored, who it is shared with, and how you can revoke access and
+    have it deleted.</p>
+
+  <h2>1. Data we access</h2>
+  <p><strong>From Google</strong>, only after you connect a Gmail account and approve Google's consent screen:</p>
+  <ul>
+    <li><strong>Your Google account email address</strong> (<code>openid</code>, <code>email</code>), to know which account was connected.</li>
+    <li><strong>Your Gmail messages and settings, read-only</strong> (<code>https://www.googleapis.com/auth/gmail.readonly</code>):
+      sender, recipients, subject, date, message text and attachments of the messages the app imports.</li>
+    <li><strong>Permission to create drafts</strong> (<code>https://www.googleapis.com/auth/gmail.compose</code>), so a reply
+      written in the app can be saved as a draft in your Gmail account for you to review.</li>
+  </ul>
+  <p><strong>From other mail providers</strong> the operator connects (for example Zoho Mail), the app reads the inbox
+    read-only in the same way. This policy's Google-specific commitments apply to data from Google; the app handles all
+    mail with the same care.</p>
+  <p><strong>From people using the app</strong>: name, email address and password (stored only as a secure hash) for
+    signing in, plus the notes, assignments, labels and drafts they create.</p>
+
+  <h2>2. How we use it</h2>
+  <p>Google user data is used only to provide the app's user-facing features:</p>
+  <ul>
+    <li>showing your mail in the team inbox, grouped into conversations;</li>
+    <li>search, labels, assignments, notes and reminders on your conversations;</li>
+    <li>keeping a simple contact list of the people you correspond with;</li>
+    <li>saving replies you write as drafts in your Gmail account;</li>
+    <li>if the operator turns it on, suggesting reply wording or summaries with an AI model that runs <strong>locally on the
+      operator's computer</strong>. Your mail is not sent to a cloud AI service, and it is not used to train any AI model.</li>
+  </ul>
+  <p>The app keeps checking connected mailboxes for new mail in the background, about every few minutes.</p>
+  <p><strong>Sending.</strong> Sending email from the app is turned off. If the operator turns it on in the future, no
+    email is sent without the operator's explicit approval of that specific email, and this policy will be updated first.</p>
+  <p><strong>Protected health information.</strong> Mailboxes the operator marks as protected (for example a health
+    practice's mailbox) are never processed by any AI, local or cloud, and are excluded from AI features entirely.</p>
+
+  <h2>3. Where it is stored and how it is protected</h2>
+  <ul>
+    <li>All mail and app data are stored in a database on the operator's own computer. Attachments are stored as files on
+      that computer. The app is not hosted in the cloud and is reachable only from that computer.</li>
+    <li>Google sign-in tokens are stored encrypted (AES-256-GCM). Passwords for other mail providers are kept in the
+      operator's operating-system keychain.</li>
+    <li>The operator may keep encrypted or access-restricted backups of the database on the same computer, to recover from
+      mistakes. Backups are covered by this policy and are deleted with the data they contain on request.</li>
+  </ul>
+
+  <h2>4. Who we share it with</h2>
+  <ul>
+    <li><strong>We do not sell your data</strong>, and we do not use or transfer it for advertising, including retargeting,
+      personalised or interest-based advertising.</li>
+    <li>We do not share Google user data with third parties. The app communicates only with the mail providers you
+      connected (Google's Gmail API and sign-in service; Zoho Mail for Zoho mailboxes) to read your mail and save drafts.</li>
+    <li>Contact-change approvals are turned on: when a change to a shared contact card needs the operator's confirmation,
+      the proposed change, which can include names and email addresses taken from mail (never from protected or private
+      mailboxes), is sent only to the operator's own approval service on the operator's computer. The operator's phone
+      gets a notification that contains no mail or contact details, and the details can be opened only on a
+      passphrase-protected page served from the operator's computer over an encrypted connection.</li>
+    <li>People the operator has invited to a hub can see the mail of the shared mailboxes in that hub. That is the purpose of
+      a team inbox. Mailboxes can also be private to one person.</li>
+    <li>We may disclose data if required by law, or to protect the security of the app.</li>
+  </ul>
+
+  <h2>5. Human access</h2>
+  <p>Apart from you and the people you share a hub with, no one reads your mail. The operator does not read your Google user
+    data except with your permission, to investigate a security problem, to comply with the law, or when the data has been
+    aggregated and anonymised for running the app.</p>
+
+  <h2>6. How long we keep it</h2>
+  <ul>
+    <li>The inbox shows the latest 50 received messages of each connected mailbox. When a new sync starts from scratch, only
+      those latest 50 are imported. Older messages that are already stored are hidden from the inbox, not deleted; they stay
+      on the operator's computer until deleted as described below.</li>
+    <li>Your mail stays in your Gmail account. The app never deletes, moves or changes messages in your Gmail account.</li>
+    <li>Saved questions to the in-app assistant are kept for 90 days, then deleted.</li>
+    <li>Everything else is kept until the mailbox is removed or you ask for deletion.</li>
+  </ul>
+
+  <h2>7. Revoking access and deleting your data</h2>
+  <ul>
+    <li><strong>Revoke Google access at any time</strong> at
+      <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (Google Account → Security →
+      Third-party apps &amp; services): choose Aureyt Mail and remove its access. From then on the app can no longer
+      read your mailbox or save drafts to it. Mail it already imported stays on the operator's computer until deleted as
+      described next.</li>
+    <li><strong>Delete your data from the app</strong>: email <a href="mailto:indhacadeh21@gmail.com">indhacadeh21@gmail.com</a> and ask the operator to remove your mailbox.
+      Within 30 days the operator: stops syncing the mailbox and deletes its stored sign-in token; revokes the app's
+      Google access if you have not already done so; deletes the mailbox's messages (including older ones hidden from the
+      inbox), conversations, drafts, notes, tasks, AI suggestions and attachment files from the operator's computer;
+      removes contact entries that came only from that mailbox; deletes backup copies that contain this data; and
+      confirms to you by email. A record that the deletion happened (dates and counts, no mail content) is kept.</li>
+    <li>Deleting data from the app does not delete anything from your Gmail account.</li>
+  </ul>
+
+  <h2>8. Google API Services User Data Policy</h2>
+  <p>Aureyt Mail's use and transfer to any other app of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.</p>
+
+  <h2>9. Children</h2>
+  <p>The app is not intended for children and is used only by invited adults.</p>
+
+  <h2>10. Changes and contact</h2>
+  <p>We will update this page before any change in how the app uses your data, and change the date at the top. Questions or
+    requests: <a href="mailto:indhacadeh21@gmail.com">indhacadeh21@gmail.com</a>.</p>
+
+  <footer>
+    <p><a href="index.html">Aureyt Mail home</a> · Operated by Aureyt · Not affiliated with or endorsed by Google.</p>
+  </footer>
+</main>
+</body>
+</html>
